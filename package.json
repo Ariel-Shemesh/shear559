@@ -1,11 +1,13 @@
 {
-  "name": "shear559-profile",
+  "name": "ariel-shemesh-profile",
   "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Scripts behind the GitHub profile README: the daily stat bar and the link check.",
   "scripts": {
-    "stats": "node scripts/build-stats.mjs"
+    "stats": "node scripts/build-stats.mjs",
+    "check": "node scripts/check-links.mjs",
+    "check:local": "node scripts/check-links.mjs --offline"
   },
   "license": "UNLICENSED"
 }

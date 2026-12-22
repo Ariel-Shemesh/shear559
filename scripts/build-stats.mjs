@@ -8,8 +8,8 @@
 import { writeFile, mkdir } from 'node:fs/promises';
 import { textRects, textWidth, GLYPH_H } from './pixel-font.mjs';
 
-const USER = process.argv[2] || 'shear559';
-const UA = { 'user-agent': 'shear559-profile-stats' };
+const USER = process.argv[2] || process.env.GITHUB_REPOSITORY_OWNER || 'Ariel-Shemesh';
+const UA = { 'user-agent': 'ariel-shemesh-profile-stats' };
 
 // The ramp runs sky -> gold across the bar, over near-black. Every number and
 // every spark bar samples the same gradient at its own x, so the three colours
@@ -177,3 +177,31 @@ for (const theme of Object.keys(THEMES)) {
   await writeFile(new URL(`../assets/stats-${theme}.svg`, import.meta.url), svg(stats, theme));
 }
 console.log(`stats: ${stats.total} contributions · ${stats.repos} public repos · ${stats.active} active days`);
+
+// Keep the README portable across repository renames. The snake workflow
+// publishes to output. The daily stats job mirrors both themes locally.
+if (process.env.GITHUB_ACTIONS === 'true' && process.env.GITHUB_REPOSITORY) {
+  const repo = process.env.GITHUB_REPOSITORY;
+  const files = ['github-snake.svg', 'github-snake-dark.svg'];
+  const pull = async file => {
+    const res = await fetch(`https://raw.githubusercontent.com/${repo}/output/${file}`, {
+      headers: UA, signal: AbortSignal.timeout(15000),
+    });
+    if (!res.ok) throw new Error(`${file} returned ${res.status}`);
+    const svg = await res.text();
+    if (!svg.startsWith('<svg ') || !svg.trimEnd().endsWith('</svg>') ||
+        !svg.includes('@keyframes') || /<(script|foreignObject)\b/i.test(svg)) {
+      throw new Error(`Invalid animation in ${file}`);
+    }
+    return svg;
+  };
+  const pair = await Promise.all(files.map(pull)).catch(error => {
+    console.warn('Keeping the previous calendar images:', error.message);
+    return null;
+  });
+  if (pair) {
+    for (const [i, file] of files.entries()) {
+      await writeFile(new URL('../assets/' + file, import.meta.url), pair[i]);
+    }
+  }
+}
