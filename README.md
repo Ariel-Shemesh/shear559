@@ -10,7 +10,7 @@
 
 I’m **Ariel Shemesh**. I build software for the work that happens between a customer’s first message and the final invoice. That includes storefronts, internal tools and AI agents.
 
-My main open-source project is **[Fabius](https://github.com/Ariel-Shemesh/fabius)**. I built it to help an AI agent decide which skills a task needs, what context to keep and how to check its work.
+I built **[Fabius](https://github.com/Ariel-Shemesh/fabius)** to help AI agents decide which skills a task needs, what context to keep and how to check their work.
 
 ## Selected work
 
