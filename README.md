@@ -1,16 +1,10 @@
-![Ariel Shemesh • software, AI and automation](.github/assets/cover.jpg)
+<img src=".github/assets/cover.jpg" width="100%" alt="Ariel Shemesh. An explorer watches the sun rise over a sea of luminous waves." />
 
 # Ariel Shemesh
 
-<p align="center">
-  <a href="https://arielshemeshweb.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://github.com/Ariel-Shemesh/fabius/blob/main/QUICKSTART.md">Install Fabius</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/ariel-shemesh/">LinkedIn</a>
-</p>
+I’m a software developer, founder of **[AVERYA](https://averya.co.il/)** and creator of **[Fabius](https://github.com/Ariel-Shemesh/fabius)**. I build storefronts, tools for running a business and software that helps AI agents work together.
 
-I build software for the work between a customer’s first message and the final invoice. That can mean a storefront, an internal tool for coordinating people and tasks, or an AI agent that helps a team review its work.
-
-I created **[Fabius](https://github.com/Ariel-Shemesh/fabius)** to answer three practical questions for an agent. Which skills does this task need? What context should carry forward? How will we know the result works?
+[Explore my portfolio](https://arielshemeshweb.vercel.app/) · [Install Fabius](https://github.com/Ariel-Shemesh/fabius/blob/main/QUICKSTART.md) · [Connect on LinkedIn](https://www.linkedin.com/in/ariel-shemesh/)
 
 ## Selected work
 
@@ -18,48 +12,48 @@ I created **[Fabius](https://github.com/Ariel-Shemesh/fabius)** to answer three 
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/Ariel-Shemesh/fabius"><img src="assets/work/fabius.webp" alt="Fabius" width="100%" /></a>
+<a href="https://github.com/Ariel-Shemesh/fabius"><img src="assets/work/fabius.webp" alt="Fabius — a copper beetle spreads its wings over a branching leaf" width="100%" /></a>
 
 ### [Fabius](https://github.com/Ariel-Shemesh/fabius)
 
-A router, a lean core and 13 specialist skills coordinate research, implementation and review across AI models.
+Which skills does a task need? A router selects from 13 specialists. A shared core guides the agent through execution and review.
 
-[Website](https://fabius-landing.vercel.app/) · [Quickstart](https://github.com/Ariel-Shemesh/fabius/blob/main/QUICKSTART.md)
+[See how routing works](https://fabius-landing.vercel.app/) · [Quickstart](https://github.com/Ariel-Shemesh/fabius/blob/main/QUICKSTART.md)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://averya.co.il/"><img src="assets/work/averya.webp" alt="AVERYA" width="100%" /></a>
+<a href="https://averya.co.il/"><img src="assets/work/averya.webp" alt="AVERYA — an astronaut reaches toward a small blue star above Earth" width="100%" /></a>
 
 ### [AVERYA](https://averya.co.il/)
 
-Our digital studio brings branding, web and app development, business automation and campaign management together.
+At our studio we design brands, build websites and apps, and connect campaigns to the tools a business uses to follow up with customers.
 
-[Visit AVERYA](https://averya.co.il/)
+[Visit the studio](https://averya.co.il/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://command-virid.vercel.app/demo"><img src="assets/work/command.webp" alt="Command" width="100%" /></a>
+<a href="https://command-virid.vercel.app/demo"><img src="assets/work/command.webp" alt="Command — a flight controller looks out at Earth from an orbital control room" width="100%" /></a>
 
 ### [Fabius Studio on Command](https://command-virid.vercel.app/demo)
 
-Follow a project from the chat into its memory graph, tasks, skills and outputs. The demo uses sample data.
+Start with a project conversation, trace its connections in the memory graph and see how tasks move between agents. The demo uses sample data.
 
-[Try the demo](https://command-virid.vercel.app/demo)
+[Try the workspace](https://command-virid.vercel.app/demo)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://arielshemeshweb.vercel.app/#selected-projects"><img src="assets/work/portfolio.webp" alt="Ariel Shemesh’s portfolio" width="100%" /></a>
+<a href="https://arielshemeshweb.vercel.app/epos"><img src="assets/work/portfolio.webp" alt="EPOS Israel — a headset in a sunlit gallery overlooking the sea" width="100%" /></a>
 
-### [Portfolio](https://arielshemeshweb.vercel.app/#selected-projects)
+### [EPOS Israel](https://arielshemeshweb.vercel.app/epos)
 
-A closer look at how I designed and built online stores, internal tools and automations.
+A company equipping a team and a shopper choosing one headset have different questions. This Hebrew storefront gives each a path through the audio catalog.
 
-[Explore projects](https://arielshemeshweb.vercel.app/#selected-projects)
+[Read the case study](https://arielshemeshweb.vercel.app/epos)
 
 </td>
 </tr>
@@ -69,7 +63,7 @@ A closer look at how I designed and built online stores, internal tools and auto
 
 - **[Mandryx](https://mandryx.vercel.app/)** explores how agents identify each other, share context and limit access to a specific task.
 - **[HYDRA Studio](https://hydra-studio.vercel.app/)** connects a dual-arm hydraulic robot model, parametric tablet design and dissolution data in a simulated workcell.
-- **[Document provenance](https://github.com/Ariel-Shemesh/seal-provenance)** includes a paper, reference implementation and conformance tests for recording the origin of documents.
+- **[SEAL · document provenance](https://github.com/Ariel-Shemesh/seal-provenance)** includes a paper, reference implementation and conformance tests for recording the origin of documents.
 
 ## Tools I use
 
@@ -78,8 +72,6 @@ A closer look at how I designed and built online stores, internal tools and auto
 **Commerce** · WordPress, WooCommerce
 
 ## GitHub activity
-
-This page uses Markdown and HTML with locally stored project images. Node.js scripts generate the activity bar and check links. GitHub Actions runs the scheduled graphics workflows.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
@@ -91,3 +83,10 @@ This page uses Markdown and HTML with locally stored project images. Node.js scr
   <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg" />
   <img alt="Animated GitHub contribution calendar" src="assets/github-snake.svg" width="100%" />
 </picture>
+
+<details>
+<summary>How this page works</summary>
+
+The project illustrations live in this repository. [Node.js scripts](scripts/) generate the activity bar and check each image and link. [GitHub Actions](.github/workflows/) refreshes the activity graphics on a schedule.
+
+</details>
