@@ -62,7 +62,7 @@ A company equipping a team and a shopper choosing one headset have different que
 ## Engineering and research
 
 - **[Mandryx](https://mandryx.vercel.app/)** explores how agents identify each other, share context and limit access to a specific task.
-- **[HYDRA Studio](https://hydra-studio.vercel.app/)** connects a dual-arm hydraulic robot model, parametric tablet design and dissolution data in a simulated workcell.
+- **[HYDRA Studio · Band One](https://hydra-studio.vercel.app/)** lets you explore the bracelet in 3D and trace a signal from the side button to the haptic motor.
 - **[SEAL · document provenance](https://github.com/Ariel-Shemesh/seal-provenance)** includes a paper, reference implementation and conformance tests for recording the origin of documents.
 
 ## Tools I use
